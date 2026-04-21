@@ -1,16 +1,16 @@
-## Hi there 👋
+# ejnik.github.io
 
-<!--
-**eJNIK/ejnik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This repository hosts the built output of a personal website, served at
+https://ejnik.github.io.
 
-Here are some ideas to get you started:
+The source lives in a private repository. Do **not** edit files here manually
+— they are overwritten on every deploy by the CI/CD pipeline.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Pages settings
+
+- Branch: `main`
+- Folder: `/ (root)`
+
+## Site URL
+
+https://ejnik.github.io
